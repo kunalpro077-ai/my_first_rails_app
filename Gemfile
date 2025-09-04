@@ -18,7 +18,7 @@ gem "stimulus-rails"
 gem "jbuilder"
 
 
-gem 'pg', '~> 1.6', '>= 1.6.1'
+gem 'pg', '~> 1.6'
 
 gem 'devise', '~> 4.9', '>= 4.9.4'
 
